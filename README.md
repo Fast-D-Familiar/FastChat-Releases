@@ -6,7 +6,13 @@
 
 FastChat is an independently developed workspace for selected third-party web services. It is not affiliated with, endorsed by, sponsored by, or an official product of any third-party service provider. Service names identify compatibility only; no platform authorization is claimed. Each service remains subject to its own terms and restrictions.
 
-This repository is reserved for approved FastChat distribution packages, release notes, SHA-256 checksums and applicable license documents. Development source code is not public. No Stable release is available yet; only approved, verified releases will appear in [Releases](https://github.com/Fast-D-Familiar/FastChat-Releases/releases).
+This repository is reserved for approved FastChat distribution packages, release notes, SHA-256 checksums and applicable license documents. Development source code is not public. **Latest Stable: [FastChat V0.7.2](https://github.com/Fast-D-Familiar/FastChat-Releases/releases/tag/v0.7.2)** (2027-01-02).
+
+- [Windows x64 Portable ZIP](https://github.com/Fast-D-Familiar/FastChat-Releases/releases/download/v0.7.2/FastChat-v0.7.2-Windows-x64-Portable.zip)
+- [SHA-256 checksum](https://github.com/Fast-D-Familiar/FastChat-Releases/releases/download/v0.7.2/FastChat-v0.7.2-Windows-x64-Portable.zip.sha256)
+- [Release manifest](https://github.com/Fast-D-Familiar/FastChat-Releases/releases/download/v0.7.2/FastChat-v0.7.2-Windows-x64-Portable.zip.manifest.json)
+
+Use the supported FastHome V0.4.1 Stable managed launch and verify the archive checksum. The executable is not Authenticode-signed. See the release for license, privacy, terms and security documents.
 
 ## Copyright
 
@@ -18,7 +24,7 @@ All Rights Reserved.
 
 Distributed under the Fast'D Familiar Proprietary Software License.
 
-Third-party components retain their applicable licenses and notices. Complete approved license terms accompany the release when available.
+Third-party components retain their applicable licenses and notices. Applicable license terms accompany the release.
 
 ## Support
 
